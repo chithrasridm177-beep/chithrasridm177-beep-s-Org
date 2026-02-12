@@ -1,0 +1,8 @@
+{
+  "name": "EduVantage LMS - Byju's Inspired",
+  "description": "A comprehensive, vibrant, and interactive Learning Management System for computer science and web development, featuring role-based access, mock tests, certificates, and an AI tutor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
